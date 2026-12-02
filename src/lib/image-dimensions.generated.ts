@@ -952,10 +952,6 @@ export const imageDimensions = {
     "width": 1224,
     "height": 810
   },
-  "/images/keet-groups/create-a-group/desktop/new-group-chat.png": {
-    "width": 1224,
-    "height": 808
-  },
   "/images/keet-groups/create-a-group/desktop/new-group-details.png": {
     "width": 1224,
     "height": 808
@@ -1106,7 +1102,7 @@ export const imageDimensions = {
   },
   "/images/keet-groups/invite-peers/desktop/invite-member-modal.png": {
     "width": 1224,
-    "height": 650
+    "height": 808
   },
   "/images/keet-groups/invite-peers/desktop/revoke-invite.png": {
     "width": 1224,
@@ -1593,10 +1589,6 @@ export const imageDimensions = {
     "height": 810
   },
   "/images/voice-and-video-calls/call-transcripts-and-summaries/desktop/start-recording-confirmation.png": {
-    "width": 1224,
-    "height": 810
-  },
-  "/images/voice-and-video-calls/call-transcripts-and-summaries/desktop/stop-recording-confirmation.png": {
     "width": 1224,
     "height": 810
   },

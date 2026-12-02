@@ -20,10 +20,11 @@ schemaType: TechArticle
 The result is posted **in the chat**, so everyone in that chat can see the transcript and summary, not just you.
 </Callout>
 
-## How do I transcribe an audio message?
+<Callout type="info">
+Transcribe is available in **Keet for desktop** only. Keet on mobile can't start a transcription yet. If someone transcribes an audio message in a chat you're in, you can open and save the transcript file on mobile like any other shared file, but mobile doesn't show the summary the same way desktop does.
+</Callout>
 
-<Tabs items={["Desktop", "Mobile"]}>
-<Tab value="Desktop">
+## How do I transcribe an audio message?
 
 1. Hover over the audio message, click the three dots '**[...]**', and select '**Transcribe**'. You can also right-click the message:
 
@@ -32,56 +33,21 @@ The result is posted **in the chat**, so everyone in that chat can see the trans
 
    ![Keet asks you to confirm that the result will be sent to the chat.](/images/file-sharing-and-messages/transcribe-audio-messages/desktop/confirmation.png "Transcribe Audio Messages 🎧 · Desktop")
 
-</Tab>
-<Tab value="Mobile">
-
-1. Long-press the audio message and tap '**Transcribe**':
-
-   ![Long-press an audio message and tap Transcribe.](/images/file-sharing-and-messages/transcribe-audio-messages/mobile/transcribe-option.png "Transcribe Audio Messages 🎧 · Mobile")
-2. Keet tells you that '**Result will be sent to chat.**' Tap '**Continue**' to start, or '**Cancel**' to close the message without transcribing anything:
-
-   ![Keet asks you to confirm that the result will be sent to the chat.](/images/file-sharing-and-messages/transcribe-audio-messages/mobile/confirmation.png "Transcribe Audio Messages 🎧 · Mobile")
-
-</Tab>
-</Tabs>
-
 If you don't want to see this message every time, tick '**Don't remind me again**' before you continue. Keet then starts transcribing right away the next time you select '**Transcribe**' on that device.
 
 ## What happens while Keet is working on it?
 
 Keet confirms with '**Your audio transcription and summary are being prepared. Please wait a moment**'. Under the audio message, it then shows what it's doing:
 
-* '**Downloading**', while it downloads the transcription or summary model (desktop shows the progress as a percentage)
+* '**Downloading**', while it downloads the transcription or summary model (with the progress as a percentage)
 * '**Transcribing**', while it turns the speech into text
 * '**Summarizing**', while it writes the summary
 
-<Tabs items={["Desktop", "Mobile"]}>
-<Tab value="Desktop">
-
 ![The audio message shows Transcribing while Keet works on it.](/images/file-sharing-and-messages/transcribe-audio-messages/desktop/transcribing.png "Transcribe Audio Messages 🎧 · Desktop")
-
-</Tab>
-<Tab value="Mobile">
-
-![The audio message shows Transcribing while Keet works on it.](/images/file-sharing-and-messages/transcribe-audio-messages/mobile/transcribing.png "Transcribe Audio Messages 🎧 · Mobile")
-
-</Tab>
-</Tabs>
 
 Keet transcribes one recording at a time. Until it finishes, '**Transcribe**' is greyed out on every audio message and shows that a transcription is already in progress:
 
-<Tabs items={["Desktop", "Mobile"]}>
-<Tab value="Desktop">
-
 ![While a transcription is running, Transcribe is greyed out and shows Transcribing in progress.](/images/file-sharing-and-messages/transcribe-audio-messages/desktop/in-progress.png "Transcribe Audio Messages 🎧 · Desktop")
-
-</Tab>
-<Tab value="Mobile">
-
-![While a transcription is running, Transcribe is greyed out and shows In progress.](/images/file-sharing-and-messages/transcribe-audio-messages/mobile/in-progress.png "Transcribe Audio Messages 🎧 · Mobile")
-
-</Tab>
-</Tabs>
 
 You can keep chatting while Keet works.
 
@@ -94,18 +60,7 @@ When Keet is done, it sends a new message to the same chat. The message replies 
 
 If the summary is long, select '**Show all**' to read the rest.
 
-<Tabs items={["Desktop", "Mobile"]}>
-<Tab value="Desktop">
-
 ![The result arrives as a reply to the audio, with the transcript file and a summary.](/images/file-sharing-and-messages/transcribe-audio-messages/desktop/result.png "Transcribe Audio Messages 🎧 · Desktop")
-
-</Tab>
-<Tab value="Mobile">
-
-![The result arrives as a reply to the audio, with the transcript file and a summary.](/images/file-sharing-and-messages/transcribe-audio-messages/mobile/result.png "Transcribe Audio Messages 🎧 · Mobile")
-
-</Tab>
-</Tabs>
 
 <Callout type="info">
 The summary is written by AI. It can get names, numbers, or places wrong, so check anything important against the transcript or the recording.
@@ -117,7 +72,7 @@ The summary is written by AI. It can get names, numbers, or places wrong, so che
 * **5 to 90 minutes:** you get both the transcript and the summary.
 * **Over 90 minutes:** Keet shows '**Couldn't summarize. This audio is too long**' and doesn't write a summary. It still transcribes the audio, so you get the transcript file.
 
-On desktop, **Transcribe** is available on computers that support local transcription. It isn't available on Intel-based Macs.
+**Transcribe** is available on computers that support local transcription. It isn't available on Intel-based Macs, or on Linux computers with an ARM processor that doesn't support SVE.
 
 ## What if transcription fails?
 
@@ -125,18 +80,7 @@ If Keet can't finish, it shows an error message and the audio message goes back 
 
 * '**Couldn't transcribe. No speech was detected**' means Keet couldn't hear anyone talking in the recording.
 
-  <Tabs items={["Desktop", "Mobile"]}>
-  <Tab value="Desktop">
-
   ![Keet shows an error when no speech is detected.](/images/file-sharing-and-messages/transcribe-audio-messages/desktop/no-speech.png "Transcribe Audio Messages 🎧 · Desktop")
-
-  </Tab>
-  <Tab value="Mobile">
-
-  ![Keet shows an error when no speech is detected.](/images/file-sharing-and-messages/transcribe-audio-messages/mobile/no-speech.png "Transcribe Audio Messages 🎧 · Mobile")
-
-  </Tab>
-  </Tabs>
 * '**Transcription failed. There was an error while downloading the model**' or '**Summarization failed. There was an error while downloading the model**' usually means your connection dropped during the first download. Check your connection and try again.
 * For any other error, try again later. If it keeps failing, [submit a report](/technical-support-and-troubleshooting/submit-a-report).
 

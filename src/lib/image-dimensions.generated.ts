@@ -552,6 +552,10 @@ export const imageDimensions = {
     "width": 1224,
     "height": 808
   },
+  "/images/file-sharing-and-messages/send-gifs/desktop/gif-picker-keet-category.png": {
+    "width": 1224,
+    "height": 808
+  },
   "/images/file-sharing-and-messages/send-gifs/desktop/gif-picker.png": {
     "width": 1224,
     "height": 808
@@ -652,14 +656,6 @@ export const imageDimensions = {
     "width": 510,
     "height": 361
   },
-  "/images/file-sharing-and-messages/sharing-files-and-media/mobile/no-preview.png": {
-    "width": 393,
-    "height": 852
-  },
-  "/images/file-sharing-and-messages/sharing-files-and-media/mobile/word-preview.png": {
-    "width": 393,
-    "height": 852
-  },
   "/images/file-sharing-and-messages/sharing-files-and-media/shared-files-appear-chat-feed-3.png": {
     "width": 590,
     "height": 366
@@ -719,30 +715,6 @@ export const imageDimensions = {
   "/images/file-sharing-and-messages/transcribe-audio-messages/desktop/transcribing.png": {
     "width": 1224,
     "height": 808
-  },
-  "/images/file-sharing-and-messages/transcribe-audio-messages/mobile/confirmation.png": {
-    "width": 393,
-    "height": 852
-  },
-  "/images/file-sharing-and-messages/transcribe-audio-messages/mobile/in-progress.png": {
-    "width": 393,
-    "height": 852
-  },
-  "/images/file-sharing-and-messages/transcribe-audio-messages/mobile/no-speech.png": {
-    "width": 393,
-    "height": 852
-  },
-  "/images/file-sharing-and-messages/transcribe-audio-messages/mobile/result.png": {
-    "width": 393,
-    "height": 852
-  },
-  "/images/file-sharing-and-messages/transcribe-audio-messages/mobile/transcribe-option.png": {
-    "width": 393,
-    "height": 852
-  },
-  "/images/file-sharing-and-messages/transcribe-audio-messages/mobile/transcribing.png": {
-    "width": 393,
-    "height": 852
   },
   "/images/installation-and-setup/android-apk-migration/settings-share-keet-offline.png": {
     "width": 1080,
@@ -1628,6 +1600,10 @@ export const imageDimensions = {
     "width": 1224,
     "height": 810
   },
+  "/images/voice-and-video-calls/call-transcripts-and-summaries/desktop/stop-recording-options.png": {
+    "width": 1224,
+    "height": 808
+  },
   "/images/voice-and-video-calls/call-transcripts-and-summaries/desktop/transcript-full-file.png": {
     "width": 1224,
     "height": 810
@@ -1671,6 +1647,14 @@ export const imageDimensions = {
   "/images/voice-and-video-calls/voice-calls/call-controls-manage-screen-sharing-4.jpg": {
     "height": 618,
     "width": 1080
+  },
+  "/images/voice-and-video-calls/voice-calls/desktop/call-preview-lobby.png": {
+    "width": 1224,
+    "height": 808
+  },
+  "/images/voice-and-video-calls/voice-calls/desktop/call-side-panel.png": {
+    "width": 1224,
+    "height": 808
   },
   "/images/voice-and-video-calls/voice-calls/join-ongoing-call-was-started-3.png": {
     "width": 925,

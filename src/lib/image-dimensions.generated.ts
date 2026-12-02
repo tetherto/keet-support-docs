@@ -572,6 +572,18 @@ export const imageDimensions = {
     "width": 1224,
     "height": 808
   },
+  "/images/file-sharing-and-messages/send-gifs/mobile/gif-caption.png": {
+    "width": 393,
+    "height": 852
+  },
+  "/images/file-sharing-and-messages/send-gifs/mobile/gif-picker.png": {
+    "width": 393,
+    "height": 852
+  },
+  "/images/file-sharing-and-messages/send-gifs/mobile/gif-preview.png": {
+    "width": 393,
+    "height": 852
+  },
   "/images/file-sharing-and-messages/share-contacts/desktop/attach-menu-contact.png": {
     "width": 1224,
     "height": 808
@@ -1120,7 +1132,15 @@ export const imageDimensions = {
     "width": 393,
     "height": 420
   },
+  "/images/keet-groups/invite-peers/mobile/group-info-invite-member.png": {
+    "width": 393,
+    "height": 852
+  },
   "/images/keet-groups/invite-peers/mobile/group-qr-code.png": {
+    "width": 393,
+    "height": 852
+  },
+  "/images/keet-groups/invite-peers/mobile/invite-member.png": {
     "width": 393,
     "height": 852
   },
@@ -1150,6 +1170,14 @@ export const imageDimensions = {
   },
   "/images/keet-groups/joining-groups/mobile/discover-communities.png": {
     "width": 383,
+    "height": 852
+  },
+  "/images/keet-groups/joining-groups/mobile/group-invite-accept-ignore.png": {
+    "width": 393,
+    "height": 852
+  },
+  "/images/keet-groups/joining-groups/mobile/group-invite-list.png": {
+    "width": 393,
     "height": 852
   },
   "/images/keet-groups/joining-groups/mobile-device-button-top-right-2.jpg": {

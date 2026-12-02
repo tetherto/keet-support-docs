@@ -628,6 +628,10 @@ export const imageDimensions = {
     "width": 1224,
     "height": 808
   },
+  "/images/file-sharing-and-messages/sharing-files-and-media/desktop/save-to-files-disabled.png": {
+    "width": 1224,
+    "height": 650
+  },
   "/images/file-sharing-and-messages/sharing-files-and-media/desktop/word-preview.png": {
     "width": 1224,
     "height": 808
@@ -964,6 +968,10 @@ export const imageDimensions = {
     "height": 720,
     "width": 804
   },
+  "/images/keet-groups/create-a-group/desktop/add-members-new-group.png": {
+    "width": 1224,
+    "height": 808
+  },
   "/images/keet-groups/create-a-group/desktop/broadcast-feed.png": {
     "width": 1224,
     "height": 808
@@ -973,6 +981,10 @@ export const imageDimensions = {
     "height": 810
   },
   "/images/keet-groups/create-a-group/desktop/new-group-chat.png": {
+    "width": 1224,
+    "height": 808
+  },
+  "/images/keet-groups/create-a-group/desktop/new-group-details.png": {
     "width": 1224,
     "height": 808
   },
@@ -1076,6 +1088,14 @@ export const imageDimensions = {
     "width": 515,
     "height": 833
   },
+  "/images/keet-groups/group-moderation/desktop/member-count-only.png": {
+    "width": 1224,
+    "height": 650
+  },
+  "/images/keet-groups/group-moderation/desktop/share-files-options.png": {
+    "width": 1224,
+    "height": 650
+  },
   "/images/keet-groups/group-moderation/list-reported-users-available-under-5.png": {
     "width": 526,
     "height": 843
@@ -1112,6 +1132,10 @@ export const imageDimensions = {
     "width": 1224,
     "height": 808
   },
+  "/images/keet-groups/invite-peers/desktop/invite-member-modal.png": {
+    "width": 1224,
+    "height": 650
+  },
   "/images/keet-groups/invite-peers/desktop/revoke-invite.png": {
     "width": 1224,
     "height": 808
@@ -1141,6 +1165,14 @@ export const imageDimensions = {
     "height": 852
   },
   "/images/keet-groups/joining-groups/desktop/discover-communities.png": {
+    "width": 1224,
+    "height": 808
+  },
+  "/images/keet-groups/joining-groups/desktop/group-invite-accept-ignore.png": {
+    "width": 1224,
+    "height": 808
+  },
+  "/images/keet-groups/joining-groups/desktop/group-invite-list.png": {
     "width": 1224,
     "height": 808
   },

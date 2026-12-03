@@ -50,5 +50,13 @@
     "tailwindcss": "^4.1.18",
     "tsx": "^4.21.0",
     "typescript": "^5.9.3"
+  },
+  "overrides": {
+    "@tetherto/docs-seo-og": {
+      "glob": "^14.0.7"
+    },
+    "fumadocs-mdx": {
+      "esbuild": "^0.28.1"
+    }
   }
 }

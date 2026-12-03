@@ -1,65 +1,67 @@
 ---
 title: "Call Transcripts & Summaries 📝"
-description: "Record a call as a video on Desktop with transcription turned on to get a shareable transcript and an AI-generated meeting summary with action items once the call ends."
+description: "Record a call on desktop with transcription turned on to get a shareable transcript and an AI-generated meeting summary with action items after the call ends."
 docType: faq
 schemaType: TechArticle
 ---
 
 ## How do I record and transcribe a call?
 
-This feature is available on **Desktop** only.
+You can record and transcribe calls on desktop only.
 
 The recording is a video of the call. It shows the call's tiles, with the person who is speaking highlighted. If your device can't encode video, Keet saves an audio-only recording instead.
 
-Select the record control in the call toolbar. In the dialog that opens, tick '**Start transcription as well**' if you also want a transcript and summary, then select '**Start recording**':
+1. During a call, select the record button in the call toolbar.
+2. In **Start recording call?**, tick **Start transcription as well** if you also want a transcript and summary.
+3. Select **Start recording**.
 
-![Select the record control in the call toolbar. In the dialog that opens, tick 'Start transcription as well'….](/images/voice-and-video-calls/call-transcripts-and-summaries/desktop/start-recording-confirmation.png "Call Transcripts & Summaries 📝")
+![The Start recording call? dialog with Start transcription as well ticked.](/images/voice-and-video-calls/call-transcripts-and-summaries/desktop/start-recording-confirmation.png "Call Transcripts & Summaries 📝 · Desktop")
 
 <Callout type="info">
-🔒 The recording is processed locally on your device to generate the transcript and summary - it isn't uploaded to a cloud transcription service. The transcription option only appears on devices that support local transcription.
+🔒 Keet processes the recording on your device to create the transcript and summary. The recording isn't uploaded to a cloud transcription service. The transcription option appears only on devices that support local transcription.
 </Callout>
 
-While it's running, the call header shows '**Recording…**' and '**Transcribing…**' - the call stays fully usable the whole time:
+While Keet records, the call header shows **Recording…** and **Transcribing…**, and you can keep using the call:
 
-![While it's running, the call header shows 'Recording…' and 'Transcribing…' - the call stays fully usable the….](/images/voice-and-video-calls/call-transcripts-and-summaries/desktop/recording-transcribing-active.png "Call Transcripts & Summaries 📝")
+![The call header shows Recording… and Transcribing… during a call.](/images/voice-and-video-calls/call-transcripts-and-summaries/desktop/recording-transcribing-active.png "Call Transcripts & Summaries 📝 · Desktop")
 
 ## How do I stop, and where does it go?
 
-Select the record control again. In '**Stop and save recording?**', choose '**Stop & Send to chat**' or '**Stop & Download**', then select '**Stop**':
+Select the record button again. In **Stop and save recording?**, choose **Stop & Send to chat** or **Stop & Download**, and then select **Stop**:
 
 ![The Stop and save recording dialog, with Stop & Send to chat, Stop & Download, and Send transcription as well.](/images/voice-and-video-calls/call-transcripts-and-summaries/desktop/stop-recording-options.png "Call Transcripts & Summaries 📝 · Desktop")
 
-You decide whether to get a transcript when you **start** the recording. '**Send transcription as well**' in this dialog only shows that choice. It's ticked if you started transcription and empty if you didn't, and you can't change it here. If you started transcription, Keet posts the transcript in the chat, even when you download the recording.
+You decide whether to get a transcript when you **start** the recording. **Send transcription as well** in this dialog only shows that choice. It's ticked if you started transcription and empty if you didn't, and you can't change it here. If you started transcription, Keet posts the transcript in the chat, even when you download the recording.
 
 <Callout type="warn">
-⏱️ Under 5 minutes, Keet warns '**Your audio is very short for a meeting summary, it may not work well for transcription**'. The summary can describe a call that never happened - check it against the recording.
+⏱️ For a recording under 5 minutes, Keet warns **Your audio is very short for a meeting summary, it may not work well for transcription**. The summary can describe a call that never happened, so check it against the recording.
 </Callout>
 
-If you send it to chat, the recording itself lands right away as a normal video message titled **Call Recording** (or an audio message if the recording is audio-only). The transcript and summary take a little longer, so Keet shows a brief preparing notice first, then lets you know once only the transcript is left to finish:
+If you send the recording to the chat, it arrives right away as a video message titled **Call Recording**, or as an audio message if the recording is audio-only. The transcript and summary take longer. Keet shows a notice while it prepares them, and another when only the transcript is left:
 
-![Keet shows a brief preparing notice, then lets you know once only the transcript is left to finish.](/images/voice-and-video-calls/call-transcripts-and-summaries/desktop/audio-delivered-transcript-preparing.png "Call Transcripts & Summaries 📝")
+![A notice says that the audio recording and transcript are being prepared.](/images/voice-and-video-calls/call-transcripts-and-summaries/desktop/audio-delivered-transcript-preparing.png "Call Transcripts & Summaries 📝 · Desktop")
 
-![Keet shows a brief preparing notice, then lets you know once only the transcript is left to finish.](/images/voice-and-video-calls/call-transcripts-and-summaries/desktop/transcript-preparing-toast.png "Call Transcripts & Summaries 📝")
+![A notice says that the call transcript will be ready soon.](/images/voice-and-video-calls/call-transcripts-and-summaries/desktop/transcript-preparing-toast.png "Call Transcripts & Summaries 📝 · Desktop")
 
 <Callout type="warn">
-If transcript or summary generation fails, your recording is unaffected - it stays available to play or download, and Keet offers to recover it if processing was interrupted.
+If Keet can't create the transcript or summary, your recording isn't affected, and you can still play or download it. If processing was interrupted, Keet offers to recover it.
 </Callout>
 
-Once ready, the transcript arrives as its own message with an AI-generated summary shown inline, and a '**Show all**' link to expand it:
+When the transcript is ready, it arrives as its own message with an AI-generated summary. Select **Show all** to expand the summary:
 
-![The transcript arrives as its own message with an AI-generated summary shown inline, and a 'Show all' link….](/images/voice-and-video-calls/call-transcripts-and-summaries/desktop/transcript-summary-message.png "Call Transcripts & Summaries 📝")
+![A transcript file message with an AI-generated summary and a Show all link.](/images/voice-and-video-calls/call-transcripts-and-summaries/desktop/transcript-summary-message.png "Call Transcripts & Summaries 📝 · Desktop")
 
 <Callout type="info">
-If a speaker can't be identified in the recording, Keet won't guess a name or attribute an action item to the wrong person. If a call has no usable speech, you'll see a clear message that there wasn't enough audio to transcribe or summarize instead of an empty result.
+If Keet can't identify a speaker, it doesn't guess a name or assign an action item to the wrong person. If a call has no usable speech, Keet tells you that there wasn't enough audio to transcribe or summarize.
 </Callout>
 
-Opening the attached file shows the full record - a summary, key decisions, action items, and the complete timestamped, speaker-labeled transcript - and its text is selectable:
+Open the attached file to read the full record: a summary, key decisions, action items, and a timestamped transcript labeled by speaker. You can select the text in the file:
 
-![Opening the attached file shows the full record - a summary, key decisions, action items, and the complete….](/images/voice-and-video-calls/call-transcripts-and-summaries/desktop/transcript-full-file.png "Call Transcripts & Summaries 📝")
+![The transcript file with a summary, key decisions, action items, and a timestamped transcript.](/images/voice-and-video-calls/call-transcripts-and-summaries/desktop/transcript-full-file.png "Call Transcripts & Summaries 📝 · Desktop")
 
-## Can I view a transcript on Mobile?
+## Can I view a transcript on mobile?
 
-Starting or processing a recording/transcription is Desktop-only. But since the result is delivered as ordinary chat messages - a video file (or an audio file), then a transcript file with its summary - Mobile can already open, play, and download them like any other shared file. Mobile doesn't yet render the AI summary card the same way Desktop does.
+You can start and process recordings and transcriptions only on desktop. The results arrive as regular chat messages: a video or audio file, and then a transcript file with its summary. On mobile, you can open, play, and download them like any other shared file. Mobile doesn't show the summary the same way desktop does.
 
 <Callout type="info">
 Already have a recording in a chat? On desktop, you can transcribe and summarize it afterwards. See [Transcribe Audio Messages](/file-sharing-and-messages/transcribe-audio-messages).

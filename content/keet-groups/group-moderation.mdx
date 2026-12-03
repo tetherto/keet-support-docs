@@ -1,115 +1,244 @@
 ---
 title: "Group Moderation ⚖️"
-description: "Keet offers multiple moderation tools for your groups and broadcast feeds."
+description: "Control what members can do in your group or broadcast feed, handle reports, and mute or remove members."
 docType: faq
 schemaType: TechArticle
 ---
 
-Being a Moderator or [Administrator](/keet-groups/admin-responsibilities), you can decide whether to enable calls, text messages, and activity notifications within your group. 
-You can pin messages and media, [assign roles to group members](/keet-groups/group-member-roles), remove messages and media, and mute those who share inappropriate content or permanently remove them from the group.
+As a Moderator or [Admin](/keet-groups/admin-responsibilities), you can decide what members can do in your group. You can also pin messages and media, [assign roles to group members](/keet-groups/group-member-roles), remove messages and media, and mute or permanently remove people who share inappropriate content.
 
-As a group Moderator or Administrator, you have access to the following settings:
+## Open the admin dashboard
 
-<div>![As a group Moderator or Administrator, you have access to the following settings:.](/images/keet-groups/group-moderation/as-group-moderator-administrator-have.png "Group Moderation ⚖️") ![As a group Moderator or Administrator, you have access to the following settings:.](/images/keet-groups/group-moderation/as-group-moderator-administrator-have-2.png "Group Moderation ⚖️")</div>
+Open the group and select its name at the top to open **Group info**. Under **Admin dashboard**, you find **Group settings**, **Reported activities**, and **Reported members**.
 
-**Group settings:**
+<Tabs items={["Desktop", "Mobile"]}>
+<Tab value="Desktop">
 
-* **Enable messages** 
-  Toggle the ability for Peers to send text messages and files. Admins and Moderators can still post.
-* **Show group activity**
-  Toggle system messages in the chat, such as when users join or leave the group, or when the group name changes.
-* **Enable link sharing**
-  Disable this to prevent members from sending or forwarding messages that contain links for all group members.
-* **Share files**
-  Choose who can send and forward files, media, and voice messages: **Everyone**, **Mods & admins**, or **No one**. See [Share files](#share-files) below.
-* **Enable calls** 
-  Toggle the ability to make calls. Disable this to turn off calling for all group members.
-* **Download videos**
-  Turn this off so members can't save videos. Videos still play in Keet. See [Sharing Files and Media](/file-sharing-and-messages/sharing-files-and-media#video-downloads).
-* **Show member list**
-  Turn this off so regular members can't see the full member list. See [Show member list](#show-member-list) below.
+![Group info with the Admin dashboard: Group settings, Reported activities, and Reported members.](/images/keet-groups/group-moderation/desktop/admin-dashboard.png "Group Moderation ⚖️ · Desktop")
 
-<Callout type="info">
-📱 The names and controls above are from desktop. On mobile, open '**Group info**', then '**Group settings**'. Under '**Who can...**', you choose who is allowed instead of using a switch. For example, to restrict video downloads or the member list, set '**Download videos**' or '**View members list**' to '**Mods & Admins**'.
-</Callout>
+</Tab>
+<Tab value="Mobile">
 
-**Reported activities**
-View the reported messages or media and the list of users that other peers in the group reported.
+![Group info with the Admin dashboard: Group settings, Reported members, and Reported activities.](/images/keet-groups/group-moderation/mobile/admin-dashboard.png "Group Moderation ⚖️ · Mobile")
 
-**Reported members**
-View the list of members who were reported by other peers for spamming or sharing inappropriate content.
+</Tab>
+</Tabs>
 
-**Group member list**
-View the list of group members, change their roles and mute or remove from the group.
+## Change group settings
+
+<Tabs items={["Desktop", "Mobile"]}>
+<Tab value="Desktop">
+
+![Group settings with a switch for each permission, and a Share files menu.](/images/keet-groups/group-moderation/desktop/group-settings.png "Group Moderation ⚖️ · Desktop")
+
+* **Enable messages**: lets Peers send text messages and files. Admins and Moderators can always post.
+* **Show group activity**: shows system messages, such as when people join or leave, or when the group name changes.
+* **Enable link sharing**: turn this off to stop members from sending or forwarding messages that contain links.
+* **Share files**: choose who can send and forward files, media, and voice messages. See [Share files](#share-files).
+* **Enable calls**: turn this off to disable calls for all members.
+* **Download videos**: turn this off so members can't save videos. See [Restrict video downloads](#restrict-video-downloads).
+* **Enable group invite**: turn this off so Peers can't [invite people](/keet-groups/invite-peers).
+* **Show member list**: turn this off so Peers can't see the full member list. See [Show member list](#show-member-list).
+
+</Tab>
+<Tab value="Mobile">
+
+![Group settings with a Who can list of permissions and the Show group activity switch.](/images/keet-groups/group-moderation/mobile/group-settings.png "Group Moderation ⚖️ · Mobile")
+
+Under **Who can...**, choose who is allowed to do each of the following:
+
+* **Send messages**
+* **Start calls**
+* **Invite members**
+* **Share links**
+* **Share files**: see [Share files](#share-files).
+* **Download videos**: see [Restrict video downloads](#restrict-video-downloads).
+* **View members list**: see [Show member list](#show-member-list).
+
+**Show group activity** is a switch under **Group settings**. It shows who joined, who left, and other group events.
+
+</Tab>
+</Tabs>
 
 ## Share files
 
-Choose who can send files, media, and voice messages in the group. Open '**Group settings**' and select '**Share files**':
+Choose who can send files, media, and voice messages in the group. Open **Group settings** and select **Share files**:
 
 * **Everyone**: all members can share files.
-* **Mods & admins**: Moderators and Admins can share. Regular members can't.
+* **Mods & admins**: Moderators and Admins can share. Peers can't.
 * **No one**: nobody in the group can share files, including Moderators and Admins.
 
-The setting applies the same way on Desktop and Mobile. Mobile labels the middle option **Mods & Admins**.
+The setting applies the same way on desktop and mobile. Mobile labels the middle option **Mods & Admins**.
 
-![Share files lists Everyone, Mods & admins, and No one.](/images/keet-groups/group-moderation/desktop/share-files-options.png "Group Moderation ⚖️ · Desktop")
+<Tabs items={["Desktop", "Mobile"]}>
+<Tab value="Desktop">
+
+![The Share files menu with Everyone, Mods & admins, and No one.](/images/keet-groups/group-moderation/desktop/share-files-options.png "Group Moderation ⚖️ · Desktop")
+
+</Tab>
+<Tab value="Mobile">
+
+![The Share files menu with Everyone, Mods & Admins, and No one.](/images/keet-groups/group-moderation/mobile/share-files-options.png "Group Moderation ⚖️ · Mobile")
+
+</Tab>
+</Tabs>
+
+## Restrict video downloads
+
+* **Desktop:** in **Group settings**, turn off **Download videos**.
+* **Mobile:** in **Group settings**, set **Download videos** to **Mods & Admins**.
+
+Videos still play in Keet. For what members see, see [Video downloads](/file-sharing-and-messages/sharing-files-and-media#video-downloads).
+
+<Tabs items={["Mobile"]}>
+<Tab value="Mobile">
+
+![The Download videos menu with Everyone and Mods & Admins.](/images/keet-groups/group-moderation/mobile/download-videos-options.png "Group Moderation ⚖️ · Mobile")
+
+</Tab>
+</Tabs>
 
 ## Show member list
 
-You can hide the full member list from regular members:
+You can hide the full member list from Peers:
 
-* **Desktop:** turn off '**Show member list**' in '**Group settings**'.
-* **Mobile:** in '**Group settings**', set '**View members list**' to '**Mods & Admins**'.
+* **Desktop:** turn off **Show member list** in **Group settings**.
+* **Mobile:** in **Group settings**, set **View members list** to **Mods & Admins**.
+
+<Tabs items={["Mobile"]}>
+<Tab value="Mobile">
+
+![The View members list menu with Everyone and Mods & Admins.](/images/keet-groups/group-moderation/mobile/view-members-list-options.png "Group Moderation ⚖️ · Mobile")
+
+</Tab>
+</Tabs>
 
 Admins and Moderators always see the full list, can search it, and can manage members.
 
-When the list is hidden, a regular member sees only the number of members in the group, such as '**2 Members**'. They can't browse or search the list, but they can still open chats and profiles of people they already see in the group.
+When the list is hidden, a Peer sees only the number of members in the group, such as **3 Members**. They can't browse or search the list, but they can still open chats and profiles of people they already see in the group.
 
-![With Show member list off, a regular member sees only the number of members.](/images/keet-groups/group-moderation/desktop/member-count-only.png "Group Moderation ⚖️ · Desktop")
+<Tabs items={["Desktop", "Mobile"]}>
+<Tab value="Desktop">
 
-## Handling reported content
+![With the member list hidden, a Peer sees only the number of members in Group info.](/images/keet-groups/group-moderation/desktop/member-count-only.png "Group Moderation ⚖️ · Desktop")
 
-When a [message is reported](/security-and-privacy/faq), admins and moderators can review the reported content and take appropriate action, such as deleting the message for all members, muting the sender, removing them from the group, or dismissing the report.
+</Tab>
+<Tab value="Mobile">
 
-To review reports, go to **Group** / '**Group Options**' / '**Reported activities**':
+![With the member list hidden, a Peer sees only the number of members in Group info.](/images/keet-groups/group-moderation/mobile/member-count-only.png "Group Moderation ⚖️ · Mobile")
 
-<div>![To review reports, go to Group / 'Group Options' / 'Reported activities':.](/images/keet-groups/group-moderation/review-reports-group-group-options-3.png "Group Moderation ⚖️") ![To review reports, go to Group / 'Group Options' / 'Reported activities':.](/images/keet-groups/group-moderation/review-reports-group-group-options-4.png "Group Moderation ⚖️")</div>
+</Tab>
+</Tabs>
 
-In this section, you can view the list of reported messages, see how many users have reported each item, jump directly to the message in the chat, and choose the appropriate action, including **Dismiss report** (available since v4.21) to clear a report without taking further action.
+## Review reported content
+
+Members can report a message from its menu with **Report**. When someone [reports a message](/security-and-privacy/faq), Admins and Moderators can review it.
+
+1. In **Group info**, select **Reported activities**.
+
+   <Tabs items={["Desktop", "Mobile"]}>
+   <Tab value="Desktop">
+
+   ![The Reported activities list with a reported message.](/images/keet-groups/group-moderation/desktop/reported-activities.png "Group Moderation ⚖️ · Desktop")
+
+   </Tab>
+   <Tab value="Mobile">
+
+   ![The Reported activities list with a reported message.](/images/keet-groups/group-moderation/mobile/reported-activities.png "Group Moderation ⚖️ · Mobile")
+
+   </Tab>
+   </Tabs>
+
+2. Select a report to open **Activity details**, which shows the message and how many users reported it.
+
+   <Tabs items={["Desktop", "Mobile"]}>
+   <Tab value="Desktop">
+
+   ![Activity details with View in chat, Remove content, Dismiss report, and Mute member.](/images/keet-groups/group-moderation/desktop/activity-details.png "Group Moderation ⚖️ · Desktop")
+
+   </Tab>
+   <Tab value="Mobile">
+
+   ![Activity details with View in chat, Mute member, Remove from group, Dismiss report, and Remove content.](/images/keet-groups/group-moderation/mobile/activity-details.png "Group Moderation ⚖️ · Mobile")
+
+   </Tab>
+   </Tabs>
+
+3. Choose an action:
+   * **View in chat** takes you to the message.
+   * **Remove content** deletes the message for all members.
+   * **Dismiss report** clears the report without further action.
+   * **Mute member** mutes the sender.
+   * **Remove from group**, on mobile, removes the sender.
 
 ## Remove content
 
-If you decide to [remove the inappropriate message or media](/file-sharing-and-messages/deleting-files-and-messages), it will be deleted for all group members.
+If you [remove an inappropriate message or file](/file-sharing-and-messages/deleting-files-and-messages), Keet deletes it for all group members.
 
 <Callout type="info">
-Please note that the message removal is permanent and cannot be undone 🗑️
+Removing a message is permanent. You can't undo it 🗑️
 </Callout>
 
-## Handling reported users
+## Review reported members
 
-If you decide to restrict a peer’s ability to post in the group, you can temporarily mute them or remove them from the group entirely.
+1. In **Group info**, select **Reported members**.
+2. Select a member to open their **Permissions** page. From there, you can change their role, mute them, or remove them from the group.
 
-The list of reported users is available under '**Group options'** / '**Reported Members'**. Selecting a member from the list takes you to the '**Manage member'** page, where you can take the appropriate action.
+<Tabs items={["Desktop", "Mobile"]}>
+<Tab value="Desktop">
 
-<div>![The list of reported users is available under 'Group options' / 'Reported Members'. Selecting a member from….](/images/keet-groups/group-moderation/list-reported-users-available-under-5.png "Group Moderation ⚖️") ![The list of reported users is available under 'Group options' / 'Reported Members'. Selecting a member from….](/images/keet-groups/group-moderation/list-reported-users-available-under-6.png "Group Moderation ⚖️")</div>
+![The Reported members list, with the number of users who reported each member.](/images/keet-groups/group-moderation/desktop/reported-members.png "Group Moderation ⚖️ · Desktop")
 
-## Mute member
+![A member's Permissions page with Mute member and Remove from group under Moderation.](/images/keet-groups/group-moderation/desktop/member-permissions.png "Group Moderation ⚖️ · Desktop")
 
-You can temporarily mute a peer in the group by selecting '**Mute member**'. 
+</Tab>
+<Tab value="Mobile">
 
-This reversible action prevents the member from sending messages in the group and hides their profile from other peers. You can unmute the member from the same menu at any time.
+![The Reported members list, with the number of users who reported each member.](/images/keet-groups/group-moderation/mobile/reported-members.png "Group Moderation ⚖️ · Mobile")
 
-![This reversible action prevents the member from sending messages in the group and hides their profile from ….](/images/keet-groups/group-moderation/mute-member-reversible-action-prevents-member-sending-7.png "Group Moderation ⚖️ · Mute member")
+![A member's Permissions page with Mute member and Remove from group under Moderation.](/images/keet-groups/group-moderation/mobile/member-permissions.png "Group Moderation ⚖️ · Mobile")
 
-## Remove member
+</Tab>
+</Tabs>
 
-Admins and Moderators can permanently remove a peer from the group by selecting '**Remove member**'. 
+## Mute a member
 
-<div>![Admins and Moderators can permanently remove a peer from the group by selecting 'Remove member'.](/images/keet-groups/group-moderation/remove-member-admins-moderators-permanently-remove-peer-8.png "Group Moderation ⚖️ · Remove member") ![Admins and Moderators can permanently remove a peer from the group by selecting 'Remove member'.](/images/keet-groups/group-moderation/remove-member-admins-moderators-permanently-remove-peer-9.png "Group Moderation ⚖️ · Remove member")</div>
+Muting stops a member from sending messages in the group and hides their profile from other peers. They aren't notified, and you can unmute them later.
+
+1. Open the member's **Permissions** page.
+2. Select **Mute member**, and then select **Mute**.
+
+<Tabs items={["Desktop", "Mobile"]}>
+<Tab value="Desktop">
+
+![The confirmation dialog for muting a member, with Cancel and Mute.](/images/keet-groups/group-moderation/desktop/mute-member.png "Group Moderation ⚖️ · Desktop")
+
+</Tab>
+<Tab value="Mobile">
+
+![The confirmation sheet for muting a member, with Mute and Cancel.](/images/keet-groups/group-moderation/mobile/mute-member.png "Group Moderation ⚖️ · Mobile")
+
+</Tab>
+</Tabs>
+
+## Remove a member
+
+1. Open the member's **Permissions** page.
+2. Select **Remove from group**, and then select **Remove**.
+
+<Tabs items={["Desktop", "Mobile"]}>
+<Tab value="Desktop">
+
+![The confirmation dialog for removing a member, with Cancel and Remove.](/images/keet-groups/group-moderation/desktop/remove-member.png "Group Moderation ⚖️ · Desktop")
+
+</Tab>
+<Tab value="Mobile">
+
+![The confirmation sheet for removing a member permanently, with Remove and Cancel.](/images/keet-groups/group-moderation/mobile/remove-member.png "Group Moderation ⚖️ · Mobile")
+
+</Tab>
+</Tabs>
 
 <Callout type="warn">
-Removing a member from a group is irreversible. 
-The user will no longer be able to rejoin this group, even if they have the invite link or group QR. 🚫
+Removing a member is permanent. They can't rejoin the group with the same profile, even if they have the invite link or QR code. 🚫
 </Callout>
-
-![The user will no longer be able to rejoin this group, even if they have the invite link or group QR. 🚫.](/images/keet-groups/group-moderation/remove-member-user-will-no-longer-able-10.png "Group Moderation ⚖️ · Remove member")

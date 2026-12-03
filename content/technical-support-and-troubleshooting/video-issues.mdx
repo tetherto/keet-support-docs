@@ -1,45 +1,63 @@
 ---
 title: "Video issues"
-description: "* Check that the camera is selected and enabled during a call:"
+description: "Fix camera problems, low video quality, switching to your rear camera, and videos that won't play in Keet."
 docType: faq
 schemaType: TechArticle
 ---
 
 ## I can't use the camera on Keet
 
-![Verify that you have granted Keet the necessary camera permissions.](/images/technical-support-and-troubleshooting/video-issues/verify-have-granted-keet-necessary.png "Video issues")
+1. During a call, or in the call preview, check that the right camera is selected and turned on:
 
-* Verify that you have granted Keet the necessary camera permissions.<br />
+   ![The video settings in the call preview, with the camera, microphone, and speaker selected.](/images/technical-support-and-troubleshooting/video-issues/desktop/video-settings-preview.png "Video issues · Desktop")
+2. Check that Keet has permission to use the camera.
 
-- [x] Desktop: '**Settings**' / '**Privacy & Security**' / '**Camera**' / '**Keet**'
-- [x] Mobile: '**Settings**' / '**Apps**' / '**Keet**' / '**Permissions**'
+   <Tabs items={["Desktop", "Mobile"]}>
+   <Tab value="Desktop">
 
-![X Mobile: 'Settings' / 'Apps' / 'Keet' / 'Permissions'.](/images/technical-support-and-troubleshooting/video-issues/mobile-settings-apps-keet-permissions-2.png "Video issues")
+   Open your system settings, go to **Privacy & Security** > **Camera**, and allow **Keet**. The following example is from macOS:
 
-* Test the camera in other apps to ensure it's functioning properly.
+   ![The macOS camera privacy settings with Keet turned on.](/images/technical-support-and-troubleshooting/video-issues/desktop/macos-camera-permission.png "Video issues · Desktop")
+
+   </Tab>
+   <Tab value="Mobile">
+
+   On Android, open **Settings** > **Apps** > **Keet** > **Permissions**, and allow **Camera**. On iOS, find **Keet** in the Settings app and turn on **Camera**.
+
+   ![The Android app permissions for Keet, with Camera under Allowed.](/images/technical-support-and-troubleshooting/video-issues/mobile/android-app-permissions.png "Video issues · Mobile")
+
+   </Tab>
+   </Tabs>
+
+3. Test the camera in another app to check that it works.
 
 ## Video quality is low
 
-* Adjust video quality settings during the call on Desktop. 
-  Click on the dropdown button next to the camera icon to change video quality.
+* On desktop, you can change the video quality during a call. Select the arrow next to the camera button, and then move the **Quality** slider under **Video Options**.
 
-![Adjust video quality settings during the call on Desktop.](/images/technical-support-and-troubleshooting/video-issues/adjust-video-quality-settings-during-3.png "Video issues")
+  ![The Video Options menu with the camera list and the Quality slider.](/images/technical-support-and-troubleshooting/video-issues/desktop/video-options-quality.png "Video issues · Desktop")
 
-* Ensure that you and your contact have a stable internet connection.
-* If Keet turned off your camera with the message '**Your device is under heavy load**', or hid someone's video with '**Video is off because your device is under heavy load**', see [What if my device is struggling?](/voice-and-video-calls/video-calls-and-share-screen#what-if-my-device-is-struggling)
+* Check that you and your contact have a stable internet connection.
+* If Keet turned off your camera with the message **Your device is under heavy load**, or hid someone's video with **Video is off because your device is under heavy load**, see [What if my device is struggling?](/voice-and-video-calls/video-calls-and-share-screen#what-if-my-device-is-struggling)
 
 ## I want to use my rear camera during a call
 
-To switch cameras when calling from your mobile device, tap the '**Flip camera**' [📸] icon
+During a call on mobile, with your camera on, tap the switch camera button on your video preview.
 
-![To switch cameras when calling from your mobile device, tap the 'Flip camera' [📸] icon.](/images/technical-support-and-troubleshooting/video-issues/switch-cameras-calling-mobile-device-4.jpg "Video issues")
+<Tabs items={["Mobile"]}>
+<Tab value="Mobile">
+
+![A call with your video preview and the switch camera button in its top corner.](/images/technical-support-and-troubleshooting/video-issues/mobile/switch-camera.png "Video issues · Mobile")
+
+</Tab>
+</Tabs>
 
 ## A video someone shared won't play
 
-Some videos are recorded with a codec (commonly **H.265 / HEVC**) that isn't supported on every device or operating system, so the video may play fine for the sender but not for you.
+Some videos use a codec, commonly **H.265 (HEVC)**, that some devices and operating systems don't support, so a video might play for the sender but not for you.
 
-Keet can't convert a video on the receiving end. Ask the sender to re-share it using '**Convert video**' - see [Convert Incompatible Videos](/file-sharing-and-messages/convert-incompatible-videos).
+Keet can't convert a video on the receiving end. Ask the sender to share it again using **Convert video**. See [Convert Incompatible Videos](/file-sharing-and-messages/convert-incompatible-videos).
 
 <Callout type="info">
-If you are experiencing further issues, please [submit a bug report](/technical-support-and-troubleshooting/submit-a-report) to the '**Bug Bandits**' group and our team will look into it.
+If you're still having problems, [submit a bug report](/technical-support-and-troubleshooting/submit-a-report) to the **Bug Bandits** group, and our team can look into it.
 </Callout>

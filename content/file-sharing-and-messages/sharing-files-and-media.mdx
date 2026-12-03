@@ -1,45 +1,82 @@
 ---
 title: "Sharing Files and Media 🗃️"
-description: "Open a chat and click the 'Attach a file' [🔗] button:"
+description: "Attach photos, videos, and files to a chat, save and preview what you receive, and check transfer details."
 docType: faq
 schemaType: TechArticle
 ---
 
 ## How can I share files and media in Keet?
 
-Open a chat and click the '**Attach a file**'[🔗] button:
+1. Open a chat and select the **+** (**Attach**) button next to the message box.
+2. Choose what to share. On desktop, you can choose **Photos or Videos**, **File**, or [**Contact**](/file-sharing-and-messages/share-contacts). On mobile, you can choose **Photo or video**, **Contact**, **File**, **Camera**, or [**Share location**](/file-sharing-and-messages/location-sharing).
 
-![Open a chat and click the 'Attach a file' button.](/images/file-sharing-and-messages/sharing-files-and-media/chat-attach-file-button.png "Sharing Files and Media 🗃️")
+   <Tabs items={["Desktop", "Mobile"]}>
+   <Tab value="Desktop">
 
-When prompted, allow Keet to access your media files.
+   ![The attach menu with Photos or Videos, File, and Contact.](/images/file-sharing-and-messages/sharing-files-and-media/desktop/attach-menu.png "Sharing Files and Media 🗃️ · Desktop")
 
-Select the files you want to share with your peers, or drag and drop them into the chat window (on desktop).
+   </Tab>
+   <Tab value="Mobile">
 
-![Select the files you want to share with your peers, or drag and drop them into the chat window (on desktop).](/images/file-sharing-and-messages/sharing-files-and-media/files-want-share-peers-drag-2.png "Sharing Files and Media 🗃️")
+   ![The attach menu with Photo or video, Contact, File, Camera, and Share location.](/images/file-sharing-and-messages/sharing-files-and-media/mobile/attach-menu.png "Sharing Files and Media 🗃️ · Mobile")
 
-Click '**Send now' \[**▶️**]** button when the files are ready. Once uploaded, all group participants will have access to the shared files.
+   </Tab>
+   </Tabs>
+
+3. If Keet asks for access to your photos, files, or camera, allow it.
+4. Select the files. On desktop, you can also drag files into the chat window.
+5. Select **Send now**.
+
+   <Tabs items={["Desktop"]}>
+   <Tab value="Desktop">
+
+   ![An attached video waiting in the message box before you send it.](/images/file-sharing-and-messages/sharing-files-and-media/desktop/attach-preview.png "Sharing Files and Media 🗃️ · Desktop")
+
+   </Tab>
+   </Tabs>
+
+After the upload, everyone in the chat can open the files.
 
 <Callout type="info">
-Group admins can limit who shares files with the '**Share files**' setting: **Everyone**, **Mods & admins**, or **No one**. If the attach options are greyed out for you, see [Group Moderation](/keet-groups/group-moderation#share-files).
+Group admins can limit who shares files with the **Share files** setting: **Everyone**, **Mods & admins**, or **No one**. If you can't select the file options, see [Group Moderation](/keet-groups/group-moderation#share-files). You can still share contacts.
+</Callout>
+
+<Tabs items={["Desktop", "Mobile"]}>
+<Tab value="Desktop">
+
+![When an admin restricts file sharing, the photo and file options in the attach menu are dimmed.](/images/file-sharing-and-messages/sharing-files-and-media/desktop/attach-disabled.png "Sharing Files and Media 🗃️ · Desktop")
+
+</Tab>
+<Tab value="Mobile">
+
+![When an admin restricts file sharing, the attach menu shows Disabled by Admin above the unavailable options.](/images/file-sharing-and-messages/sharing-files-and-media/mobile/attach-disabled.png "Sharing Files and Media 🗃️ · Mobile")
+
+</Tab>
+</Tabs>
+
+<Callout type="info">
+If a video you attach might not play on all devices, Keet offers to create a compatible version before sending. See [Convert Incompatible Videos](/file-sharing-and-messages/convert-incompatible-videos). 🎞️
 </Callout>
 
 <Callout type="info">
-If a video you attach may not play on all devices, Keet offers to create a compatible version before sending - see [Convert Incompatible Videos](/file-sharing-and-messages/convert-incompatible-videos). 🎞️
-</Callout>
-
-<Callout type="info">
-Since it’s peer-to-peer, both devices need to be online for smooth and fast file transfer. 🟢
+Because Keet is peer-to-peer, both devices need to be online for fast and reliable file transfers. 🟢
 </Callout>
 
 ### Receive and download files
 
-Shared files appear in the chat feed. To preview, click images, videos, or supported file types (e.g., .txt, .pdf). To download a file, click the three dots next to it and select '**Save to files**'. If '**Save to files**' is greyed out on a video, see [Video downloads](#video-downloads) below.
+Shared files appear in the chat. To preview an image, video, or supported file, such as `.txt` or `.pdf`, select it. To save a file on desktop, open its menu (**•••**) and select **Save to files**. If you can't select **Save to files** on a video, see [Video downloads](#video-downloads).
 
-![Shared files appear in the chat feed. To preview, click images, videos, or supported file types (e.g., .txt….](/images/file-sharing-and-messages/sharing-files-and-media/shared-files-appear-chat-feed-3.png "Sharing Files and Media 🗃️")
+<Tabs items={["Desktop"]}>
+<Tab value="Desktop">
+
+![The menu of a shared video with View Details, Save to files, and Clear cache.](/images/file-sharing-and-messages/sharing-files-and-media/desktop/file-menu.png "Sharing Files and Media 🗃️ · Desktop")
+
+</Tab>
+</Tabs>
 
 #### Video downloads
 
-Group admins and moderators can stop members from saving videos. In '**Group settings**', turn off '**Download videos**' on desktop, or set it to '**Mods & Admins**' on mobile. Members can still watch videos in Keet, but they can't save them:
+Group admins and moderators can stop members from saving videos. In **Group settings**, they turn off **Download videos** on desktop, or set it to **Mods & Admins** on mobile. Members can still watch videos in Keet, but they can't save them:
 
 * Playback keeps working. Other attachments, such as documents and images, still download as usual.
 * Videos a member already saved stay on their device. Admins and moderators can still save videos.
@@ -47,25 +84,27 @@ Group admins and moderators can stop members from saving videos. In '**Group set
 <Tabs items={["Desktop", "Mobile"]}>
 <Tab value="Desktop">
 
-In a video's menu, '**Save to files**' is greyed out and shows '**Disabled by admin**'. The download option in the media viewer is disabled in the same way.
+In a video's menu, **Save to files** is dimmed and shows **Disabled by admin**. The download option in the media viewer is disabled in the same way.
 
-![A video's menu shows Save to files greyed out with the label Disabled by admin.](/images/file-sharing-and-messages/sharing-files-and-media/desktop/save-to-files-disabled.png "Sharing Files and Media 🗃️ · Desktop")
+![A video's menu shows Save to files dimmed with the label Disabled by admin.](/images/file-sharing-and-messages/sharing-files-and-media/desktop/save-to-files-disabled.png "Sharing Files and Media 🗃️ · Desktop")
 
 </Tab>
 <Tab value="Mobile">
 
-On mobile, members also can't share or forward the video. In the video's options, '**Save to files**', '**Share**', and '**Forward**' are disabled under '**Disabled by admin**'. In the media viewer, '**Save to files**' and '**Share**' are disabled the same way.
+On mobile, members also can't share or forward the video. In the video's options, **Save to files**, **Share**, and **Forward** are disabled under **Disabled by admin**. In the media viewer, **Save to files** and **Share** are disabled the same way.
 
-If you save, share, or forward a group of files that includes videos, Keet leaves the videos out and shows a warning such as '**Videos not forwarded**', with '**Video downloads are disabled by an admin in this group**'.
+![A video's options show Save to files, Share, and Forward dimmed under Disabled by admin.](/images/file-sharing-and-messages/sharing-files-and-media/mobile/save-to-files-disabled.png "Sharing Files and Media 🗃️ · Mobile")
+
+If you save, share, or forward a group of files that includes videos, Keet leaves the videos out and shows a warning such as **Videos not forwarded**, with **Video downloads are disabled by an admin in this group**.
 
 </Tab>
 </Tabs>
 
-To lift the restriction, turn '**Download videos**' back on, or set it to '**Everyone**' on mobile.
+To lift the restriction, an admin turns **Download videos** back on, or sets it to **Everyone** on mobile.
 
 #### Preview documents
 
-You can read a shared document in Keet without saving it first. Select the file in the chat, and Keet opens a preview. Close the preview with the **✕** button when you're done. Nothing is saved to your device unless you choose to save the file.
+You can read a shared document in Keet without saving it first. Select the file in the chat, and Keet opens a preview. When you're done, close the preview with the **✕** button. Nothing is saved to your device unless you choose to save the file.
 
 Keet can preview:
 
@@ -77,9 +116,9 @@ Keet can preview:
 
 The preview opens in a document viewer where you can scroll through the pages, zoom in or out, and download or print the file.
 
-![A Word document opens in a preview, without saving it first.](/images/file-sharing-and-messages/sharing-files-and-media/desktop/word-preview.png "Sharing Files and Media 🗃️ · Desktop")
+![A Word document open in a preview.](/images/file-sharing-and-messages/sharing-files-and-media/desktop/word-preview.png "Sharing Files and Media 🗃️ · Desktop")
 
-![An Excel spreadsheet opens in a preview.](/images/file-sharing-and-messages/sharing-files-and-media/desktop/excel-preview.png "Sharing Files and Media 🗃️ · Desktop")
+![An Excel spreadsheet open in a preview.](/images/file-sharing-and-messages/sharing-files-and-media/desktop/excel-preview.png "Sharing Files and Media 🗃️ · Desktop")
 
 Keet converts Word, Excel, and PowerPoint files on your device before it shows them, so larger files can take a moment. Keet shows a loading indicator while it works. If you don't want to wait, close the preview to go back to the chat.
 
@@ -87,31 +126,30 @@ Keet converts Word, Excel, and PowerPoint files on your device before it shows t
 Document preview is available in **Keet for desktop** only. On mobile, save the file to your device to open it with another app.
 </Callout>
 
-Other file types, such as `.zip` archives, can't be previewed. Save them to your device to open them with another app.
+You can't preview other file types, such as `.zip` archives. Save them to your device to open them with another app.
 
-#### Monitor file transfer status
+#### Monitor file transfers
 
-On the desktop,  the download process status bar appears in the top left corner of the app: 
+On desktop, a download status bar appears at the top of the app:
 
-![On the desktop, the download process status bar appears in the top left corner of the app:.](/images/file-sharing-and-messages/sharing-files-and-media/desktop-download-process-status-bar-4.png "Sharing Files and Media 🗃️")
+![The download status bar shows the file name, progress, and speeds.](/images/file-sharing-and-messages/sharing-files-and-media/desktop-download-process-status-bar-4.png "Sharing Files and Media 🗃️ · Desktop")
 
-When the file download is complete, the status will update:
+When the download finishes, the status updates:
 
-![When the file download is complete, the status will update:.](/images/file-sharing-and-messages/sharing-files-and-media/file-download-complete-status-will-5.png "Sharing Files and Media 🗃️")
+![The download status after the file finishes downloading.](/images/file-sharing-and-messages/sharing-files-and-media/file-download-complete-status-will-5.png "Sharing Files and Media 🗃️ · Desktop")
 
-Hover your mouse over the shared file to see its upload/download speed and the number of peers sharing it.
+Point to a shared file to see its download and upload speeds and the number of peers sharing it.
 
-![Hover your mouse over the shared file to see its upload/download speed and the number of peers sharing it.](/images/file-sharing-and-messages/sharing-files-and-media/hover-mouse-over-shared-file-6.png "Sharing Files and Media 🗃️")
+![Pointing to a shared video shows download speed, upload speed, and the number of peers.](/images/file-sharing-and-messages/sharing-files-and-media/desktop/transfer-details.png "Sharing Files and Media 🗃️ · Desktop")
 
 <Callout type="info">
-The ‘Seeds’ icon shows how many people have parts of the shared file. 
- To finish downloading, the sender may need to be online. 👥
+The peers icon shows how many people have parts of the shared file. To finish downloading, the sender might need to be online. 👥
 </Callout>
 
-#### How to speed up the file transfer?
+#### Speed up file transfers
 
-Keep the chat open on both devices while transferring files to ensure seamless communication.
+Keep the chat open on both devices during the transfer.
 
 <Callout type="info">
-Upload speed depends on your and the seed's internet connection. 📡
+Transfer speed depends on your internet connection and on the connections of the peers sharing the file. 📡
 </Callout>

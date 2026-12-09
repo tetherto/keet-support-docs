@@ -3,12 +3,13 @@ import Script from 'next/script';
 /**
  * Google Tag Manager.
  *
- * Opt-in at build time: renders nothing unless NEXT_PUBLIC_GTM_ID is set to a
- * valid `GTM-…` ID, so local dev, PR builds and forks send no data.
+ * The container ID is public (it is in the page source of every site that uses
+ * it), so it is hardcoded. Skipped in `next dev` so local work does not send
+ * hits to the production container.
  *
  * What fires (GA4, Ads, other pixels) is decided entirely by the container, not
- * by this repo. Use a container whose triggers are scoped to the docs host; a
- * container with "All Pages" tags will run them here too.
+ * by this repo. Tags set to "All Pages" in the container run on this site too,
+ * so scope them to the docs host there.
  *
  * Consent Mode v2 is pushed as "denied" before the container loads, so nothing
  * stores or reads cookies until a CMP tag in the container calls
@@ -18,10 +19,10 @@ import Script from 'next/script';
  * page-view triggers depend on). The `<noscript>` iframe is omitted on purpose:
  * it would load the container without any consent step.
  */
-const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID?.trim();
+const GTM_ID = 'GTM-WJ9RXPJF';
 
 export function GoogleTagManager() {
-  if (!GTM_ID || !/^GTM-[A-Z0-9]{4,}$/.test(GTM_ID)) return null;
+  if (process.env.NODE_ENV !== 'production') return null;
 
   return (
     <Script id="gtm-init" strategy="afterInteractive">

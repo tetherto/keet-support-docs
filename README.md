@@ -33,6 +33,10 @@ npm run serve
 
 Static export is written to `out/`.
 
+### Analytics (optional)
+
+Google Analytics 4 is off unless `NEXT_PUBLIC_GA_MEASUREMENT_ID` (`G-…`) is set at build time. It runs in Consent Mode v2 with everything denied by default; `NEXT_PUBLIC_GA_CONSENT=granted` flips `analytics_storage` only. See `.env.example` and `src/components/google-analytics.tsx`.
+
 ## Scripts
 
 | Script | Description |

@@ -35,7 +35,7 @@ Static export is written to `out/`.
 
 ### Analytics
 
-Production builds load Google Tag Manager (container ID hardcoded in `src/components/google-tag-manager.tsx`; `npm run dev` does not). Consent Mode v2 starts as denied; the container (for example a consent-banner tag) is responsible for granting it. GA4 and any other tags are configured in the container, not in this repo.
+Pages load Google Tag Manager only when served from `support.keet.io` (hostname checked in the browser; container ID hardcoded in `src/components/google-tag-manager.tsx`). Localhost, `npm run dev` and PR previews do not load it. Consent Mode v2 starts as denied; the container (for example a consent-banner tag) is responsible for granting it. GA4 and any other tags are configured in the container, not in this repo.
 
 ## Scripts
 

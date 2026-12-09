@@ -35,7 +35,7 @@ Static export is written to `out/`.
 
 ### Analytics (optional)
 
-Google Analytics 4 is off unless `NEXT_PUBLIC_GA_MEASUREMENT_ID` (`G-…`) is set at build time. It runs in Consent Mode v2 with everything denied by default; `NEXT_PUBLIC_GA_CONSENT=granted` flips `analytics_storage` only. See `.env.example` and `src/components/google-analytics.tsx`.
+Google Tag Manager is off unless `NEXT_PUBLIC_GTM_ID` (`GTM-…`) is set at build time. Consent Mode v2 starts as denied; the container (for example a consent-banner tag) is responsible for granting it. GA4 and any other tags are configured in the container, not in this repo. See `.env.example` and `src/components/google-tag-manager.tsx`.
 
 ## Scripts
 

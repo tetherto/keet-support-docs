@@ -2,7 +2,7 @@ import './global.css';
 import type { Metadata } from 'next';
 import { Poppins } from 'next/font/google';
 import { Provider } from '@/app/provider';
-import { GoogleAnalytics } from '@/components/google-analytics';
+import { GoogleTagManager } from '@/components/google-tag-manager';
 import { getDocsSeoConfig } from '@/lib/seo-config';
 
 export const dynamic = 'force-static';
@@ -24,7 +24,7 @@ export default function Layout({ children }: LayoutProps<'/'>) {
     <html lang="en" className={poppins.className} suppressHydrationWarning>
       <body className="flex flex-col min-h-screen">
         <Provider>{children}</Provider>
-        <GoogleAnalytics />
+        <GoogleTagManager />
       </body>
     </html>
   );

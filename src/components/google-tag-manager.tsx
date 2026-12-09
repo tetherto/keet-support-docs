@@ -1,15 +1,20 @@
+'use client';
+
+import { GoogleTagManager as NextGoogleTagManager } from '@next/third-parties/google';
 import Script from 'next/script';
+import { useSyncExternalStore } from 'react';
 
 /**
- * Google Tag Manager.
+ * Google Tag Manager via `@next/third-parties`.
  *
  * The container ID is public (it is in the page source of every site that loads
  * it), so it is hardcoded.
  *
  * The site is a static export, so "only on support.keet.io" is decided in the
- * browser: the inline script does nothing unless `location.hostname` matches.
- * That keeps localhost, `next dev`, and PR previews (e.g. *.kinsta.page) from
- * sending hits to the production container.
+ * browser: nothing is rendered on the server or during hydration, and the tag
+ * mounts only if `location.hostname` matches. That keeps localhost, `next dev`
+ * and PR previews (e.g. *.kinsta.page) from sending hits to the production
+ * container.
  *
  * What fires (GA4, Ads, other pixels) is decided entirely by the container, not
  * by this repo. Tags set to "All Pages" in the container run on this site too,
@@ -18,19 +23,27 @@ import Script from 'next/script';
  * Consent Mode v2 is pushed as "denied" before the container loads, so Google
  * tags do not store or read cookies until a CMP tag in the container calls
  * `consent update`. Non-Google pixels in the container are not gated by this.
+ * It is a separate inline script because gtag commands must be pushed as an
+ * `arguments` object, which the library's `dataLayer` prop cannot do.
  *
- * Uses Google's standard loader snippet (including the `gtm.start` event, which
- * page-view triggers depend on). The `<noscript>` iframe is omitted on purpose:
- * it would load the container without any consent step.
+ * The library omits the `<noscript>` iframe, which suits us: it would load the
+ * container without any consent step.
  */
 const GTM_ID = 'GTM-WJ9RXPJF';
 const GTM_HOSTNAME = 'support.keet.io';
 
+const subscribe = () => () => {};
+const isDocsHost = () => window.location.hostname === GTM_HOSTNAME;
+const isServer = () => false;
+
 export function GoogleTagManager() {
+  const enabled = useSyncExternalStore(subscribe, isDocsHost, isServer);
+  if (!enabled) return null;
+
   return (
-    <Script id="gtm-init" strategy="afterInteractive">
-      {`
-        if (window.location.hostname === '${GTM_HOSTNAME}') {
+    <>
+      <Script id="gtm-consent-default" strategy="afterInteractive">
+        {`
           window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}
           gtag('consent', 'default', {
@@ -39,13 +52,9 @@ export function GoogleTagManager() {
             ad_user_data: 'denied',
             ad_personalization: 'denied'
           });
-          (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-          new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-          j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-          'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-          })(window,document,'script','dataLayer','${GTM_ID}');
-        }
-      `}
-    </Script>
+        `}
+      </Script>
+      <NextGoogleTagManager gtmId={GTM_ID} />
+    </>
   );
 }

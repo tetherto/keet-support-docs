@@ -16,9 +16,8 @@ import { useSyncExternalStore } from 'react';
  * and PR previews (e.g. *.kinsta.page) from sending hits to the production
  * container.
  *
- * What fires (GA4, Ads, other pixels) is decided entirely by the container, not
- * by this repo. Tags set to "All Pages" in the container run on this site too,
- * so scope them to the docs host there.
+ * This is the docs' own container, separate from the keet.io one. What fires is
+ * decided entirely by the container, not by this repo.
  *
  * Consent Mode v2 is pushed as "denied" before the container loads, so Google
  * tags do not store or read cookies until a CMP tag in the container calls
@@ -29,7 +28,7 @@ import { useSyncExternalStore } from 'react';
  * The library omits the `<noscript>` iframe, which suits us: it would load the
  * container without any consent step.
  */
-const GTM_ID = 'GTM-WJ9RXPJF';
+const GTM_ID = 'GTM-5NZM4LP2';
 const GTM_HOSTNAME = 'support.keet.io';
 
 const subscribe = () => () => {};

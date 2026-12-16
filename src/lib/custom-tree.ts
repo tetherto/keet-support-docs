@@ -42,7 +42,7 @@ export const customTree: Node[] = [
       { type: 'page', name: 'Group Member Roles 🥷', url: '/keet-groups/group-member-roles' },
       { type: 'page', name: 'Group Moderation ⚖️', url: '/keet-groups/group-moderation' },
       { type: 'page', name: 'Admin Responsibilities 👑', url: '/keet-groups/admin-responsibilities' },
-      { type: 'page', name: 'Leave Group🚪', url: '/keet-groups/leave-group' },
+      { type: 'page', name: 'Leave Group 🚪', url: '/keet-groups/leave-group' },
     ],
   },
   {
@@ -106,7 +106,7 @@ export const customTree: Node[] = [
       url: '/voice-and-video-calls',
     },
     children: [
-      { type: 'page', name: 'Voice calls 📞', url: '/voice-and-video-calls/voice-calls' },
+      { type: 'page', name: 'Voice Calls 📞', url: '/voice-and-video-calls/voice-calls' },
       {
         type: 'page',
         name: 'Video Calls & Share Screen 🎬',
@@ -134,10 +134,10 @@ export const customTree: Node[] = [
     children: [
       { type: 'page', name: 'Recover a Profile', url: '/technical-support-and-troubleshooting/recover-a-profile' },
       { type: 'page', name: 'Delete Profile', url: '/technical-support-and-troubleshooting/delete-profile' },
-      { type: 'page', name: 'Keet App issues', url: '/technical-support-and-troubleshooting/keet-app-issues' },
+      { type: 'page', name: 'Keet App Issues', url: '/technical-support-and-troubleshooting/keet-app-issues' },
       { type: 'page', name: 'Auto-Updates on macOS', url: '/technical-support-and-troubleshooting/auto-updates-macos' },
-      { type: 'page', name: 'Sound issues', url: '/technical-support-and-troubleshooting/sound-issues' },
-      { type: 'page', name: 'Video issues', url: '/technical-support-and-troubleshooting/video-issues' },
+      { type: 'page', name: 'Sound Issues', url: '/technical-support-and-troubleshooting/sound-issues' },
+      { type: 'page', name: 'Video Issues', url: '/technical-support-and-troubleshooting/video-issues' },
       { type: 'page', name: 'Other Issues', url: '/technical-support-and-troubleshooting/other-issues' },
       { type: 'page', name: 'How to Report Bugs', url: '/technical-support-and-troubleshooting/submit-a-report' },
       { type: 'page', name: 'Languages', url: '/technical-support-and-troubleshooting/languages' },

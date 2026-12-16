@@ -1728,6 +1728,10 @@ export const imageDimensions = {
     "height": 490,
     "width": 1080
   },
+  "/images/technical-support-and-troubleshooting/other-issues/update-available-prompt.png": {
+    "width": 457,
+    "height": 331
+  },
   "/images/technical-support-and-troubleshooting/recover-a-profile/add-file-and-input-password-desktop.png": {
     "width": 1224,
     "height": 810
